@@ -1,0 +1,15 @@
+{
+  "verified": [
+    {
+      "query": "",
+      "answer": ""
+    }
+  ],
+  "failures": [
+    {
+      "query": "",
+      "wrong_answer": "",
+      "reason": "user_marked_wrong"
+    }
+  ]
+}

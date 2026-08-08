@@ -1,0 +1,18 @@
+{
+  "Hybrid_RAG_Architecture_with_MLOps121": {
+    "chunks": 59,
+    "pdf_path": "app/data\\pdfs\\Hybrid_RAG_Architecture_with_MLOps121.pdf"
+  },
+  "Towards_QoS_Driven_6G_Conversational_Orchestration_Framework_for_Edge_to_Cloud_Continuum_IEEE_ACCESS_Updated14": {
+    "chunks": 60,
+    "pdf_path": "app/data\\pdfs\\Towards_QoS_Driven_6G_Conversational_Orchestration_Framework_for_Edge_to_Cloud_Continuum_IEEE_ACCESS_Updated14.pdf"
+  },
+  "Hybrid_RAG_Architecture_with_MLOps102": {
+    "chunks": 59,
+    "pdf_path": "app/data\\pdfs\\Hybrid_RAG_Architecture_with_MLOps102.pdf"
+  },
+  "Hybrid_RAG_Architecture_with_MLOps12": {
+    "chunks": 59,
+    "pdf_path": "app/data\\pdfs\\Hybrid_RAG_Architecture_with_MLOps12.pdf"
+  }
+}
